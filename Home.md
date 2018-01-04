@@ -1,1 +1,1 @@
-Welcome to <thehandmade.in> drive wiki!
+Welcome to [thehandmade.in](thehandmade.in) drive wiki!
